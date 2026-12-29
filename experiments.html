@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experiments · iGEM 2027 Team Wiki</title>
+  <meta name="description" content="iGEM 2027 team wiki. Content to be added.">
+  <meta name="theme-color" content="#0b1c2c">
+  <style>html{background:#f7fafc}</style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230b1c2c'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='900' fill='%239fd6f5'%3ESUDA%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      var nativeVT = 'onpagereveal' in window && location.protocol !== 'file:';
+      if (!nativeVT) d.classList.add('page-enter');
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="experiments">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="svg-defs" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <linearGradient id="crestGrad" x1="10" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#216a9e"></stop>
+      <stop offset="1" stop-color="#17527a"></stop>
+    </linearGradient>
+    <linearGradient id="crestGradSoft" x1="12" y1="10" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9fd6f5"></stop>
+      <stop offset="1" stop-color="#7cc4f5"></stop>
+    </linearGradient>
+  </defs>
+  <symbol id="crest" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="29" fill="#ffffff" stroke="url(#crestGrad)" stroke-width="2.2"></circle>
+    <text x="32" y="38.4" text-anchor="middle" textLength="42" lengthAdjust="spacingAndGlyphs" font-family="Inter, 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="19" font-weight="900" fill="url(#crestGrad)">SUDA</text>
+  </symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5"></path><path d="M6.5 10v9.5h11V10"></path><path d="M10 19.5V14h4v5.5"></path></symbol>
+  <symbol id="i-project" viewBox="0 0 24 24"><path d="M12 6c-2-1.5-4.5-1.8-7-1.5v13c2.5-.3 5 0 7 1.5 2-1.5 4.5-1.8 7-1.5v-13c-2.5-.3-5 0-7 1.5z"></path><path d="M12 6v13"></path></symbol>
+  <symbol id="i-experiments" viewBox="0 0 24 24"><path d="M9 3h6"></path><path d="M10 3v6l-5 8.5A2 2 0 0 0 6.7 21h10.6a2 2 0 0 0 1.7-3.5L14 9V3"></path><path d="M7.5 15h9"></path></symbol>
+  <symbol id="i-results" viewBox="0 0 24 24"><path d="M4 20h16"></path><path d="M7 20v-6"></path><path d="M12 20V5"></path><path d="M17 20v-9"></path></symbol>
+  <symbol id="i-members" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><path d="M16 5.2a3 3 0 0 1 0 5.6"></path><path d="M18 14.5c1.7.9 3 2.7 3 5.5"></path></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"></path></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"></path></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"></rect><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"></rect><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"></rect><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"></rect></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5"></path><path d="M4 4l6 6"></path><path d="M15 20h5v-5"></path><path d="m20 20-6-6"></path></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"></rect><circle cx="8.5" cy="9.5" r="1.5"></circle><path d="m4.5 17 5-4.5 3.5 3 2.5-2 4.5 4"></path></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5 13.9 9.6 20 11.5l-6.1 1.9L12 19.5l-1.9-6.1L4 11.5l6.1-1.9z"></path></symbol>
+</svg>
+  <div class="bg-layers" id="bgLayers" aria-hidden="true">
+  <div class="blob-depth" style="--depth:0.55"><span class="blob blob-1"></span></div>
+  <div class="blob-depth" style="--depth:1.05"><span class="blob blob-2"></span></div>
+  <div class="blob-depth" style="--depth:0.8"><span class="blob blob-3"></span></div>
+  <div class="blob-depth" style="--depth:1.25"><span class="blob blob-4"></span></div>
+  <div class="blob-depth" style="--depth:0.9"><span class="blob blob-5"></span></div>
+</div>
+  <header class="site-nav" id="siteNav">
+  <div class="dock-shell">
+    <nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-indicator" aria-hidden="true"></span>
+      <a class="dock-link" href="index.html" data-page="home" aria-label="Home">
+        <span class="dock-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-home"></use></svg></span>
+        <span class="dock-label">Home</span>
+      </a>
+      <a class="dock-link" href="project.html" data-page="project" aria-label="Project">
+        <span class="dock-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-project"></use></svg></span>
+        <span class="dock-label">Project</span>
+      </a>
+      <a class="dock-link" href="experiments.html" data-page="experiments" aria-label="Experiments" aria-current="page">
+        <span class="dock-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-experiments"></use></svg></span>
+        <span class="dock-label">Experiments</span>
+      </a>
+      <a class="dock-link" href="results.html" data-page="results" aria-label="Results">
+        <span class="dock-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-results"></use></svg></span>
+        <span class="dock-label">Results</span>
+      </a>
+      <a class="dock-link" href="members.html" data-page="members" aria-label="Members">
+        <span class="dock-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-members"></use></svg></span>
+        <span class="dock-label">Members</span>
+      </a>
+    </nav>
+  </div>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Expand navigation" aria-controls="dock" aria-expanded="false" tabindex="-1" aria-hidden="true">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#crest"></use></svg>
+  </button>
+</header>
+  <div id="page" class="page">
+    <main id="main">
+  <section class="page-head">
+    <p class="eyebrow" data-reveal style="--i:0">Experiments</p>
+    <h1 class="page-title" data-reveal style="--i:1">Experiments</h1>
+    <div class="placeholder-block placeholder-intro" data-reveal style="--i:2">
+      <span class="skeleton skeleton-line skeleton-w65"></span>
+      <span class="skeleton skeleton-line skeleton-w85"></span>
+      <span class="skeleton skeleton-line skeleton-w50"></span>
+      <span class="placeholder-note">Experiment overview to be added</span>
+    </div>
+  </section>
+
+  <section class="section section-tight" aria-label="Experiment placeholders">
+    <div class="stack">
+      <article class="record" data-reveal style="--i:0">
+        <div class="record-head">
+          <h2 class="record-title">Experiment 01</h2>
+          <span class="record-tag">To be added</span>
+        </div>
+        <div class="record-grid">
+          <div class="placeholder-figure" role="img" aria-label="Experiment figure placeholder">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"></use></svg>
+            <span>Figure to be added</span>
+          </div>
+          <div class="placeholder-lines">
+            <span class="skeleton skeleton-line skeleton-w80"></span>
+            <span class="skeleton skeleton-line skeleton-w95"></span>
+            <span class="skeleton skeleton-line skeleton-w70"></span>
+            <span class="skeleton skeleton-line skeleton-w45"></span>
+            <span class="placeholder-note">Protocol and notes to be added</span>
+          </div>
+        </div>
+      </article>
+      <article class="record" data-reveal style="--i:1">
+        <div class="record-head">
+          <h2 class="record-title">Experiment 02</h2>
+          <span class="record-tag">To be added</span>
+        </div>
+        <div class="record-grid">
+          <div class="placeholder-figure" role="img" aria-label="Experiment figure placeholder">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"></use></svg>
+            <span>Figure to be added</span>
+          </div>
+          <div class="placeholder-lines">
+            <span class="skeleton skeleton-line skeleton-w80"></span>
+            <span class="skeleton skeleton-line skeleton-w95"></span>
+            <span class="skeleton skeleton-line skeleton-w70"></span>
+            <span class="skeleton skeleton-line skeleton-w45"></span>
+            <span class="placeholder-note">Protocol and notes to be added</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="page-next" data-reveal>
+    <p class="page-next-label">Next</p>
+    <a class="btn btn-primary magnetic pressable" href="results.html">
+      <span class="btn-label">Continue to results</span>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+    </a>
+  </section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-inner">
+    <a class="footer-crest" href="index.html" aria-label="Back to home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#crest"></use></svg>
+    </a>
+    <p class="footer-text">iGEM 2027 Team Wiki</p>
+    <p class="footer-note">All content will be added as the project develops.</p>
+  </div>
+</footer>
+  </div>
+  <a class="crest-float" href="index.html" aria-label="Team crest — back to home">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#crest"></use></svg>
+</a>
+  <button class="overview-toggle pressable" id="overviewToggle" type="button" aria-expanded="false" aria-controls="overview" aria-label="Page overview">
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-grid"></use></svg>
+  <span class="overview-toggle-label">Overview</span>
+  <kbd class="overview-key">O</kbd>
+</button>
+  
+  <div class="overview" id="overview" role="dialog" aria-modal="true" aria-label="Page overview" hidden>
+  <div class="overview-panel">
+    <div class="overview-head">
+      <p class="overview-title">Overview</p>
+      <p class="overview-hint">Press <kbd>O</kbd> or <kbd>Esc</kbd> to close</p>
+      <button class="overview-close pressable" type="button" aria-label="Close overview">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="overview-grid">
+      <a class="overview-card" href="index.html" data-page="home">
+        <span class="overview-preview"><span class="mini mini-home">
+        <span class="mini-blob mini-blob-a"></span><span class="mini-blob mini-blob-b"></span>
+        <span class="mini-crest"></span>
+        <span class="mini-bar mini-w30 mini-soft"></span>
+        <span class="mini-bar mini-w60 mini-tall"></span>
+        <span class="mini-bar mini-w45 mini-soft"></span>
+        <span class="mini-pill"></span>
+        <span class="mini-list"><span></span><span></span><span></span></span>
+      </span></span>
+        <span class="overview-meta">
+          <span class="overview-name">Home</span>
+          
+        </span>
+      </a>
+      <a class="overview-card" href="project.html" data-page="project">
+        <span class="overview-preview"><span class="mini mini-project">
+        <span class="mini-bar mini-w25 mini-soft"></span>
+        <span class="mini-bar mini-w50 mini-tall"></span>
+        <span class="mini-block mini-h20"></span>
+        <span class="mini-grid mini-grid-3"><span class="mini-tall-tile"></span><span class="mini-tall-tile"></span><span class="mini-tall-tile"></span></span>
+      </span></span>
+        <span class="overview-meta">
+          <span class="overview-name">Project</span>
+          
+        </span>
+      </a>
+      <a class="overview-card is-current" href="experiments.html" data-page="experiments" aria-current="page">
+        <span class="overview-preview"><span class="mini mini-experiments">
+        <span class="mini-bar mini-w25 mini-soft"></span>
+        <span class="mini-bar mini-w50 mini-tall"></span>
+        <span class="mini-record"><span class="mini-thumb"></span><span class="mini-lines"><span class="mini-bar mini-w80"></span><span class="mini-bar mini-w60 mini-soft"></span><span class="mini-bar mini-w70 mini-soft"></span></span></span><span class="mini-record"><span class="mini-thumb"></span><span class="mini-lines"><span class="mini-bar mini-w80"></span><span class="mini-bar mini-w60 mini-soft"></span><span class="mini-bar mini-w70 mini-soft"></span></span></span>
+      </span></span>
+        <span class="overview-meta">
+          <span class="overview-name">Experiments</span>
+          <span class="overview-now">Current</span>
+        </span>
+      </a>
+      <a class="overview-card" href="results.html" data-page="results">
+        <span class="overview-preview"><span class="mini mini-results">
+        <span class="mini-bar mini-w25 mini-soft"></span>
+        <span class="mini-bar mini-w50 mini-tall"></span>
+        <span class="mini-grid"><span class="mini-tall-tile"></span><span class="mini-tall-tile"></span></span>
+        <span class="mini-bars"><span></span><span></span><span></span><span></span><span></span></span>
+      </span></span>
+        <span class="overview-meta">
+          <span class="overview-name">Results</span>
+          
+        </span>
+      </a>
+      <a class="overview-card" href="members.html" data-page="members">
+        <span class="overview-preview"><span class="mini mini-members">
+        <span class="mini-bar mini-w25 mini-soft"></span>
+        <span class="mini-bar mini-w45 mini-tall"></span>
+        <span class="mini-member"><span class="mini-avatar"></span><span class="mini-lines"><span class="mini-bar mini-w70 mini-tall"></span><span class="mini-bar mini-w50 mini-soft"></span><span class="mini-bar mini-w35 mini-soft"></span></span></span><span class="mini-member"><span class="mini-avatar"></span><span class="mini-lines"><span class="mini-bar mini-w70 mini-tall"></span><span class="mini-bar mini-w50 mini-soft"></span><span class="mini-bar mini-w35 mini-soft"></span></span></span><span class="mini-member"><span class="mini-avatar"></span><span class="mini-lines"><span class="mini-bar mini-w70 mini-tall"></span><span class="mini-bar mini-w50 mini-soft"></span><span class="mini-bar mini-w35 mini-soft"></span></span></span>
+      </span></span>
+        <span class="overview-meta">
+          <span class="overview-name">Members</span>
+          
+        </span>
+      </a>
+    </div>
+  </div>
+</div>
+  <div class="transition-veil" aria-hidden="true"></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
